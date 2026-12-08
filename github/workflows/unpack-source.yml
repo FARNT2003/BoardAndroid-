@@ -1,5 +1,5 @@
 
-name: Unpack BoardAndroid source
+name: Unpack BoardAndroid! source
 
 on:
   workflow_dispatch:
@@ -31,5 +31,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Extract BoardAndroid source"
+          git commit -m "Extract BoardAndroid! source"
           git push
